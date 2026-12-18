@@ -23,6 +23,7 @@ Cada lição conta **o sintoma** (o que você vê), **a causa** (o que estava ac
 | [No self-host, a API admin do Auth pode recusar a chave nova](licoes/supabase-e-postgres/gotrue-self-hosted-recusa-chave-nova-no-admin.md) | criar e editar usuário |
 | [No self-host, a Edge Function editada roda o código antigo até reiniciar](licoes/supabase-e-postgres/edge-function-editada-nao-muda-sem-restart.md) | correção que não entrava no ar |
 | [Extensão criada sem SCHEMA some quando a carga troca o schema de lugar](licoes/supabase-e-postgres/extensao-criada-sem-schema-some-na-troca-de-schema.md) | busca com tempo esgotado por semanas |
+| [Busca por similaridade lenta numa VPS pequena: o gargalo costuma ser o disco, e a ordem da tabela resolve](licoes/supabase-e-postgres/busca-lenta-em-vps-e-disco-e-nao-cpu.md) | busca de 20 s caindo no tempo limite |
 
 ### Infraestrutura
 
