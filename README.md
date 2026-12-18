@@ -22,6 +22,7 @@ Cada lição conta **o sintoma** (o que você vê), **a causa** (o que estava ac
 | [Relógio atrasado faz o token vencido continuar indo, e o 401 vira a tela errada](licoes/supabase-e-postgres/token-vencido-por-relogio-atrasado.md) | usuário "sem acesso" de vez em quando |
 | [No self-host, a API admin do Auth pode recusar a chave nova](licoes/supabase-e-postgres/gotrue-self-hosted-recusa-chave-nova-no-admin.md) | criar e editar usuário |
 | [No self-host, a Edge Function editada roda o código antigo até reiniciar](licoes/supabase-e-postgres/edge-function-editada-nao-muda-sem-restart.md) | correção que não entrava no ar |
+| [Extensão criada sem SCHEMA some quando a carga troca o schema de lugar](licoes/supabase-e-postgres/extensao-criada-sem-schema-some-na-troca-de-schema.md) | busca com tempo esgotado por semanas |
 
 ### Infraestrutura
 
@@ -31,6 +32,7 @@ Cada lição conta **o sintoma** (o que você vê), **a causa** (o que estava ac
 | [Duas stacks do Compose com o mesmo nome de projeto derrubam uma à outra](licoes/infra/compose-com-mesmo-nome-de-projeto-derruba-outra-stack.md) | login de outro SaaS com 502 |
 | [Atrás do ingress do Swarm, todo acesso chega com o mesmo IP interno](licoes/infra/ingress-do-swarm-esconde-o-ip-real.md) | investigação de incidente |
 | [`docker logs` não é log de auditoria](licoes/infra/docker-logs-nao-guarda-o-incidente.md) | investigação de incidente |
+| [Agendador do Laravel em container sem init acumula processos zumbis](licoes/infra/agendador-laravel-sem-init-acumula-zumbis.md) | tabela de processos do servidor enchendo |
 
 ### Meta (Facebook, Instagram, WhatsApp)
 
