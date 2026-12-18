@@ -95,6 +95,7 @@ Cada lição conta **o sintoma** (o que você vê), **a causa** (o que estava ac
 | Lição | O que quebrou |
 |---|---|
 | [Um ancestral com `backdrop-filter` muda o `position: fixed` do filho](licoes/frontend/backdrop-filter-quebra-position-fixed.md) | menu mobile cortado |
+| [`placeholderData` mostra as mensagens do contato anterior ao trocar de conversa](licoes/frontend/placeholderdata-mostra-a-conversa-anterior.md) | conversa errada na tela por um instante |
 
 ### Ferramentas
 
