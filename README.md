@@ -40,6 +40,8 @@ Cada lição conta **o sintoma** (o que você vê), **a causa** (o que estava ac
 | Lição | O que quebrou |
 |---|---|
 | [Conta de anúncio compartilhada: o token lê, mas não escreve](licoes/meta/conta-de-anuncio-compartilhada-le-mas-nao-escreve.md) | criar anúncio pela API |
+| [Token de usuário da Meta cai quando a pessoa troca a senha](licoes/meta/token-de-usuario-cai-quando-a-senha-muda.md) | relatório diário sem os números |
+| [A tag HUMAN_AGENT só vale para resposta digitada por uma pessoa](licoes/meta/tag-human-agent-so-em-resposta-de-pessoa.md) | IA e follow-up respondendo fora da janela de 24 h |
 | [Clique para WhatsApp com erro 2490257 ou 2446886: o conjunto está na página errada](licoes/meta/clique-para-whatsapp-erro-2490257-pagina-errada.md) | campanha que não subia |
 | [App Review da Meta: as travas do formulário](licoes/meta/app-review-da-meta-travas-do-formulario.md) | envio do app para revisão |
 | [Publicar no Instagram pela Graph API](licoes/meta/publicar-no-instagram-pela-graph-api.md) | publicação agendada |
@@ -58,6 +60,7 @@ Cada lição conta **o sintoma** (o que você vê), **a causa** (o que estava ac
 |---|---|
 | [Um limite diário do provedor de transcrição deixou o agente mudo para áudio](licoes/ia/limite-diario-do-provedor-calou-o-agente.md) | agente de atendimento |
 | [A transcrição da OpenAI recusa o áudio quando a extensão não bate](licoes/ia/transcricao-recusa-extensao-que-nao-bate.md) | áudio gravado no navegador |
+| [O agente diz que não consegue abrir a imagem porque a ferramenta só entregou o nome do arquivo](licoes/ia/agente-diz-que-nao-abre-a-imagem.md) | cliente tendo que repetir o dado do print |
 
 ### E-mail
 
