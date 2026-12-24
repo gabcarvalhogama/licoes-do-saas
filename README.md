@@ -79,6 +79,7 @@ Cada lição conta **o sintoma** (o que você vê), **a causa** (o que estava ac
 
 | Lição | O que quebrou |
 |---|---|
+| [A API de índices do Banco Central recusa série diária longa e às vezes responde vazio](licoes/apis-em-geral/banco-central-sgs-limites-e-resposta-vazia.md) | cálculo de correção e juros |
 | [O `urllib` do Python leva 403 onde o `curl` passa](licoes/apis-em-geral/urllib-do-python-leva-403-onde-o-curl-passa.md) | scripts de integração |
 
 ### Produto
